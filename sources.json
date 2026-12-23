@@ -163,5 +163,150 @@
     "name": "Ajans Spor",
     "country_code": "TR",
     "youtube": "https://www.youtube.com/feeds/videos.xml?channel_id=UCkw_UteLQ3bqqQ6sMYV20aA"
+  },
+  "aa.com.tr": {
+    "name": "Anadolu Ajansı",
+    "country_code": "TR",
+    "youtube": ""
+  },
+  "milliyet.com.tr": {
+    "name": "Milliyet",
+    "country_code": "TR",
+    "youtube": ""
+  },
+  "sabah.com.tr": {
+    "name": "Sabah",
+    "country_code": "TR",
+    "youtube": ""
+  },
+  "yenisafak.com": {
+    "name": "Yeni Şafak",
+    "country_code": "TR",
+    "youtube": ""
+  },
+  "karar.com": {
+    "name": "Karar",
+    "country_code": "TR",
+    "youtube": ""
+  },
+  "bianet.org": {
+    "name": "Bianet",
+    "country_code": "TR",
+    "youtube": ""
+  },
+  "birgun.net": {
+    "name": "BirGün",
+    "country_code": "TR",
+    "youtube": ""
+  },
+  "evrensel.net": {
+    "name": "Evrensel",
+    "country_code": "TR",
+    "youtube": ""
+  },
+  "diken.com.tr": {
+    "name": "Diken",
+    "country_code": "TR",
+    "youtube": ""
+  },
+  "medyascope.tv": {
+    "name": "Medyascope",
+    "country_code": "TR",
+    "youtube": ""
+  },
+  "kisadalga.net": {
+    "name": "Kısa Dalga",
+    "country_code": "TR",
+    "youtube": ""
+  },
+  "dokuz8haber.net": {
+    "name": "dokuz8 Haber",
+    "country_code": "TR",
+    "youtube": ""
+  },
+  "star.com.tr": {
+    "name": "Star",
+    "country_code": "TR",
+    "youtube": ""
+  },
+  "aksam.com.tr": {
+    "name": "Akşam",
+    "country_code": "TR",
+    "youtube": ""
+  },
+  "bloomberght.com": {
+    "name": "Bloomberg HT",
+    "country_code": "TR",
+    "youtube": ""
+  },
+  "dw.com": {
+    "name": "DW Türkçe",
+    "country_code": "TR",
+    "youtube": ""
+  },
+  "tr.euronews.com": {
+    "name": "Euronews Türkçe",
+    "country_code": "TR",
+    "youtube": ""
+  },
+  "indyturk.com": {
+    "name": "Independent Türkçe",
+    "country_code": "TR",
+    "youtube": ""
+  },
+  "shiftdelete.net": {
+    "name": "ShiftDelete.Net",
+    "country_code": "TR",
+    "youtube": ""
+  },
+  "webrazzi.com": {
+    "name": "Webrazzi",
+    "country_code": "TR",
+    "youtube": ""
+  },
+  "openai.com": {
+    "name": "OpenAI",
+    "country_code": "US",
+    "youtube": ""
+  },
+  "deepmind.google": {
+    "name": "Google DeepMind",
+    "country_code": "GB",
+    "youtube": ""
+  },
+  "blog.google": {
+    "name": "Google Blog",
+    "country_code": "US",
+    "youtube": ""
+  },
+  "techcrunch.com": {
+    "name": "TechCrunch",
+    "country_code": "US",
+    "youtube": ""
+  },
+  "theverge.com": {
+    "name": "The Verge",
+    "country_code": "US",
+    "youtube": ""
+  },
+  "technologyreview.com": {
+    "name": "MIT Technology Review",
+    "country_code": "US",
+    "youtube": ""
+  },
+  "arstechnica.com": {
+    "name": "Ars Technica",
+    "country_code": "US",
+    "youtube": ""
+  },
+  "wired.com": {
+    "name": "WIRED",
+    "country_code": "US",
+    "youtube": ""
+  },
+  "the-decoder.com": {
+    "name": "The Decoder",
+    "country_code": "DE",
+    "youtube": ""
   }
 }

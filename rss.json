@@ -20,7 +20,21 @@
       "http://feeds.bbci.co.uk/news/world/rss.xml",
       "https://www.aljazeera.com/xml/rss/all.xml",
       "https://www.scmp.com/rss/5/feed",
-      "https://haberglobal.com/rss/gundem"
+      "https://haberglobal.com/rss/gundem",
+      "https://www.aa.com.tr/tr/rss/default?cat=guncel",
+      "https://www.milliyet.com.tr/rss/rssnew/gundemrss.xml",
+      "https://www.sabah.com.tr/rss/gundem.xml",
+      "https://www.yenisafak.com/rss",
+      "https://www.karar.com/service/rss.php",
+      "https://bianet.org/rss/bianet",
+      "https://www.birgun.net/rss/home",
+      "https://www.evrensel.net/rss/haber.xml",
+      "https://www.diken.com.tr/feed/",
+      "https://medyascope.tv/feed/",
+      "https://kisadalga.net/service/rss.php",
+      "https://www.dokuz8haber.net/rss",
+      "https://www.star.com.tr/rss/rss.asp",
+      "https://www.aksam.com.tr/rss/"
     ]
   },
   {
@@ -64,7 +78,11 @@
       "http://feeds.bbci.co.uk/news/world/rss.xml",
       "https://www.aljazeera.com/xml/rss/all.xml",
       "https://www.scmp.com/rss/5/feed",
-      "https://haberglobal.com/rss/dunya"
+      "https://haberglobal.com/rss/dunya",
+      "https://www.aa.com.tr/tr/rss/default?cat=dunya",
+      "https://rss.dw.com/xml/rss-tur-all",
+      "https://tr.euronews.com/rss",
+      "https://www.indyturk.com/rss.xml"
     ]
   },
   {
@@ -82,7 +100,9 @@
       "https://www.bbc.com/turkce/ekonomi/index.xml",
       "https://onedio.com/Publisher/publisher-ekonomi.rss",
       "https://onedio.com/Publisher/publisher-finans.rss",
-      "https://www.trthaber.com/ekonomi_articles.rss"
+      "https://www.trthaber.com/ekonomi_articles.rss",
+      "https://www.aa.com.tr/tr/rss/default?cat=ekonomi",
+      "https://www.bloomberght.com/rss"
     ]
   },
   {
@@ -118,7 +138,8 @@
       "https://www.dailymail.com/sport/index.rss",
       "https://nypost.com/sports/feed",
       "https://feeds.bbci.co.uk/sport/rss.xml",
-      "https://haberglobal.com/rss/spor"
+      "https://haberglobal.com/rss/spor",
+      "https://www.aa.com.tr/tr/rss/default?cat=spor"
     ]
   },
   {
@@ -162,7 +183,9 @@
       "https://nypost.com/tech/feed/",
       "https://feeds.bbci.co.uk/news/technology/rss.xml",
       "https://www.scmp.com/rss/36/feed",
-      "https://haberglobal.com/rss/bilim-teknoloji"
+      "https://haberglobal.com/rss/bilim-teknoloji",
+      "https://www.aa.com.tr/tr/rss/default?cat=bilim-teknoloji",
+      "https://shiftdelete.net/feed"
     ]
   },
   {
@@ -293,6 +316,23 @@
       "https://www.theguardian.com/uk/travel/rss",
       "https://www.nytimes.com/services/xml/rss/nyt/Travel.xml",
       "https://www.dailymail.com/travel/index.rss"
+    ]
+  },
+  {
+    "kategori": "AI",
+    "rss": [
+      "https://webrazzi.com/kategori/yapay-zeka/feed",
+      "https://shiftdelete.net/yapay-zeka/feed",
+      "https://openai.com/news/rss.xml",
+      "https://deepmind.google/blog/rss.xml",
+      "https://blog.google/technology/ai/rss/",
+      "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml",
+      "https://www.technologyreview.com/topic/artificial-intelligence/feed",
+      "https://arstechnica.com/ai/feed/",
+      "https://www.wired.com/feed/tag/ai/latest/rss",
+      "https://www.theguardian.com/technology/artificialintelligenceai/rss",
+      "https://the-decoder.com/feed/"
     ]
   }
 ]
