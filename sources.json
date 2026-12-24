@@ -264,6 +264,11 @@
     "country_code": "TR",
     "youtube": ""
   },
+  "mistral.ai": {
+    "name": "Mistral AI",
+    "country_code": "FR",
+    "youtube": ""
+  },
   "openai.com": {
     "name": "OpenAI",
     "country_code": "US",
